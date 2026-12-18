@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohrix.is-a.dev/sitemap.xml
